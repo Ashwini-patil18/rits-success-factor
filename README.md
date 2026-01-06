@@ -1,2 +1,2 @@
 # rits-success-factor
-This is my first Git Repository
+Where Skills Turn Into Success.
